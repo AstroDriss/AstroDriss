@@ -30,6 +30,9 @@
 ![ft_printf](https://github.com/leogaudin/42_project_badges/raw/main/badges/get_next_line_bonus.webp)
 ![push_swap](https://github.com/leogaudin/42_project_badges/raw/main/badges/push_swap_bonus.webp)
 
+## Skills
+![My Skills](https://skillicons.dev/icons?i=linux,c,html,css,tailwind,js,ts,react,git,python,astro,vim,mysql&perline=7)
+
 <h3 align="left">Connect with me:</h3>
 
 - Portfolio [idriss.douiri.org](idriss.douiri.org)
